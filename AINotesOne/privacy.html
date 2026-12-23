@@ -22,8 +22,9 @@
 <p class="updated">Last updated: December 23, 2026</p>
 
 <p><strong>The short version: your recordings never leave your iPhone.</strong>
-AI Notes is built entirely around on-device processing. There is no account, and we cannot see, hear, or read anything you record.
-We do count how the app is used, without your name and without anything you said. That is described below.</p>
+AI Notes is built around on-device processing. It requires no account, and we cannot
+see, hear, or read anything you record. To learn which parts of the app work and which
+do not, we count how it is used — never what you say, write, or read in it.</p>
 
 <h2>What stays on your device</h2>
 <ul>
@@ -35,10 +36,17 @@ We do count how the app is used, without your name and without anything you said
 <p>Deleting a recording in the app permanently deletes its audio file and all derived data. Deleting the app deletes everything.</p>
 
 <h2>What we collect</h2>
-<p><strong>Usage events.</strong> From version 1.1.0 the app sends us short, anonymous events about how it is used, so we can see what works and what does not: which screens are opened and for how long, which features are used, whether a recording was summarized successfully, and whether a membership was started. Each event carries a random installation number, the app version, the device model, the iOS version and the App Store country. It never contains your audio, transcripts, summaries, titles, notes, names, contact details or location.</p>
-<p>These events are stored on our own collector, hosted by Cloudflare. We do not sell them, do not share them with advertisers, and do not use them to follow you across other apps or websites. There is no advertising SDK in the app and no account system.</p>
+<p>Usage statistics, sent to our own servers under a random identifier created on your device when you first open the app:</p>
+<ul>
+  <li><strong>What happened in the app</strong> — for example that a recording was started or finished, a summary was ready, a file was exported, a screen or an offer was opened and for how long, or a permission was answered.</li>
+  <li><strong>Counts and lengths</strong> — for example how long a recording lasted, how many words its transcript has, and how many decisions a summary found.</li>
+  <li><strong>Your choices from fixed lists</strong> — for example the kind of recording ("Meeting", "Lecture") or the file format of an export.</li>
+  <li><strong>Basic device details</strong> — app version, device model, iOS version, language, region setting, App Store country, and time zone.</li>
+  <li><strong>Subscription status</strong> — which plan was offered, started, renewed, or cancelled.</li>
+</ul>
+<p>These statistics never contain audio, transcripts, summaries, titles, speaker names, questions you ask, or anything else you say or type. They do not contain your name, contact details, precise location, or an advertising identifier. We use them only to improve AI Notes. We do not sell them, show ads, or track you across other companies' apps and websites.</p>
+<p>The servers and the database are hosted for us by <a href="https://vercel.com/legal/privacy-policy">Vercel</a>, <a href="https://neon.com/privacy-policy">Neon</a>, <a href="https://policies.google.com/privacy">Google Firebase</a>, and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 <p><strong>Messages you write to us.</strong> If you tell us what went wrong, the app opens an ordinary email that you send yourself. We see your address and your message, and we use them only to answer you.</p>
-<p><strong>Purchases and installs.</strong> Adapty receives an anonymous identifier, your purchase events and, if you came from an Apple Ads campaign, which campaign it was. This tells us which ads work. It never receives anything you record.</p>
 
 <h2>AI model downloads</h2>
 <p>Some on-device AI features (speech transcription models, speaker
@@ -47,7 +55,7 @@ time they are used. These are one-way downloads of software components —
 no audio, transcripts, or personal data is ever included in these requests.</p>
 
 <h2>Subscriptions</h2>
-<p>Purchases are processed by Apple. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to validate subscriptions; RevenueCat receives an anonymous app-generated identifier and your App Store purchase receipt — never your recordings, transcripts, name, or contact details. See RevenueCat's privacy policy for details on their processing.</p>
+<p>Purchases are processed by Apple. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to validate subscriptions; RevenueCat receives an anonymous app-generated identifier and your App Store purchase receipt — never your recordings, transcripts, name, or contact details. We also use <a href="https://adapty.io/privacy/">Adapty</a> to learn whether an install or a subscription came from one of our App Store ads; it receives the same kind of anonymous identifier and purchase information. See their privacy policies for details on their processing.</p>
 
 <h2>Notifications</h2>
 <p>Local notifications (reminders and offers) are scheduled on your device. We do not operate a push server.</p>
